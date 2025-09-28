@@ -1,0 +1,90 @@
+@import './funMixVariables';
+#upperNav{
+    width: 100%;
+    height: rem(25);
+    background-color: $primaryColor;
+    flex-direction: row;
+    color: white;
+    
+    a{
+        color: white !important;
+    }
+    section i{
+    position: relative;
+    z-index: 1;
+    &::after{
+        @include after;
+        top: 50%;
+        left: 50%;
+        width: rem(25);
+        height:rem(25);
+        border-radius: 50%;
+        content: "";
+        background-color: rgba(255, 255, 255, 0.245);
+        transform: translate(-50%, -50%);
+        z-index:-1;
+        display: none;
+    }
+    
+    &:hover::after{
+        display: block;
+    }
+}
+}
+a{
+    text-decoration: none;
+}
+a, i {
+    color: white;
+    
+}
+nav{
+background-color: rgba(255, 255, 255, 0.863) !important;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+.nav-item{
+    margin: 0px $navItemMargin;
+    position: relative;
+    &::after{         
+        @include after;
+        content: "";
+        height: 60%;
+        width: rem(1);
+        top: 20%;
+        background-color: rgb(117, 117, 117);
+        right: -($navItemMargin);
+            }
+    &:last-child::after{
+        display: none;
+    }
+
+   .navLink{
+    color: black;
+    transition: 0.1s;
+    &:hover{
+        color: $primaryColor;
+    }
+} 
+}
+
+#okvirlogo{
+    width: rem(160);
+    height: auto;
+    img{
+        width: 100%;
+        height: 100%;
+    }
+}
+}
+
+
+@media screen and (max-width:767px){
+nav .nav-item::after{
+    display: none;
+}
+nav .nav-item{
+    border-bottom: 1px solid rgba(128, 128, 128, 0.374);
+}
+.nav-item:last-child{
+    border-bottom: none;
+}
+}

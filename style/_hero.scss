@@ -1,0 +1,55 @@
+@import './funMixVariables';
+#slider-img{
+    background-image: url('../img/heroImg1.jpg');
+    height: 80vh;
+    position: relative;
+    @include d-flex(center,center);
+    background-size:cover;
+    background-position: center;
+    &::after{
+        @include after;
+        width: 100%;
+        height: 100%;
+        top: 0px;
+        left: 0px;
+        content: "";
+         background-color: rgba(rgb(10, 10, 56),0.4);
+        
+    }
+    section{
+        z-index: 1;
+        h1{
+            color: white;
+            font-size: $titleSize;
+            font-weight: 700;
+            text-shadow: 0px 0px 30px rgb(77, 77, 77);
+        }
+       .buttonHero{
+            width: 130px;
+            height: 50px;
+            background-color: $primaryColorDarken;
+            color: white;
+            transition: 0.2s;
+            &:hover{
+                background-color: white;
+                color: black;
+            }
+        
+        }
+        .buttonHero-2{
+            width: 130px;
+            height: 50px;
+            border: 2px solid white;
+            background-color: transparent;
+            color: white;
+            transition: 0.2s;
+            &:hover{
+                background-color: white;
+                color: black;
+            }
+        
+        }
+
+    }
+    
+}

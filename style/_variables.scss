@@ -1,0 +1,10 @@
+$primaryColor:#5BC0DE;
+$primaryColorDarken: darken($primaryColor, 15%);
+$primaryColorLighten: lighten($primaryColor, 20%);
+$navItemMargin: rem(20);
+$titleSize: calc(2rem + 1.5vw);
+$secondary-color:#2C6693;
+
+.bg-smoke-color {
+    background-color: #fafafa;
+ }

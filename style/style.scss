@@ -1,0 +1,21 @@
+@import './header';
+@import './hero';
+@import './footer';
+@import './about';
+@import './main';
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Montserrat", serif;
+}
+h1,h2,h3{
+    font-family: "Mukta", serif;
+}
+a{
+    text-decoration: none !important;
+}
+.okvir{
+    border:2px solid black;
+    height: 200px;
+}
